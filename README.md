@@ -1,0 +1,2 @@
+# Campus-Pulse
+CampusPulse is a campus event discovery platform that connects students, clubs, and campus communities through real-time event updates. Students can discover upcoming activities, explore event details, and stay informed about what's happening around campus, while organizers can publish and manage events in one centralized platform.
